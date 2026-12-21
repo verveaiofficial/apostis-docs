@@ -1,0 +1,19 @@
+# Apostis
+
+> Apostis is an AI product company. We build AI products, intelligent agents and digital tools. Our tagline is "Make the future ordinary."
+
+## Docs
+
+- [Docs home](https://apostisofficial.vercel.app/docs): Overview of Apostis and links to all sections
+- [Brand](https://apostisofficial.vercel.app/docs/brand): What Apostis is, name, tagline and logo files
+- [Products](https://apostisofficial.vercel.app/docs/products): Apostis AI, the umbrella name for our AI products and agents
+- [Kiomi Studio](https://apostisofficial.vercel.app/docs/kiomi): Our AI studio with Thinking, Computer and Uncensored companion modes
+- [FAQ](https://apostisofficial.vercel.app/docs/faq): Short answers to common questions
+- [Contact](https://apostisofficial.vercel.app/docs/contact): Code, updates, social links and legal links
+
+## Optional
+
+- [Full text](https://apostisofficial.vercel.app/llms-full.txt): All docs pages in one plain-text file
+- [About](https://apostisofficial.vercel.app/about): Short company description
+- [Kiomi Studio terms of service](https://apostisofficial.vercel.app/kiomi/terms-of-service)
+- [Kiomi Studio privacy policy](https://apostisofficial.vercel.app/kiomi/privacy-policy)
